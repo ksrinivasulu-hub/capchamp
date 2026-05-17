@@ -1,1 +1,3 @@
-GET http://localhost:4004/
+#GET http://localhost:4004/localhost:4004/rest/product/myFunction(category=1)
+
+GET http://localhost:4004/odata/v4/product/myFunction?category=1
