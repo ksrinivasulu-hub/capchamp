@@ -1,2 +1,6 @@
-ID,name,price,supplier_ID
-27269754,name-27269754,19600899.4,13476236
+ID,name,describe,prod_price,prod_stock,emission,rating
+2448230,Cars,describe-2448230,300000.00,150,20000,A
+2448231,Bikes,describe-2448230,20000.00,300,30000,A+
+2448232,Tractors,describe-2448230,40000.00,100,40000,B+
+2448233,Cycles,describe-2448230,5000.00,160,60000,C+
+2448234,Motor-Cycles,Modern Cycles with the least features,250000.00,100,,A
