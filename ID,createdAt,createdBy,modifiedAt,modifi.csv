@@ -1,0 +1,3 @@
+ID,createdAt,createdBy,modifiedAt,modifiedBy,emission,rating,name,describe,prod_price,prod_stock,criticality,supplier_ID
+f33a9437-b806-4b9b-9189-a8d4c34414ba,2024-09-10T00:00:00.000Z,system_admin,2025-01-15T00:00:00.000Z,system_admin,180,4,BMW,Premium luxury vehicle with high performance,60000,30,4,13476236
+bebbdd4e-6049-4c5a-9647-92e46f4afa8b,2024-09-12T00:00:00.000Z,system_admin,2025-01-25T00:00:00.000Z,system_admin,170,3,Safari,Spacious SUV with excellent comfort and durability,45000,50,3,13476238

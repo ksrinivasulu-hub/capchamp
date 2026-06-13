@@ -15,7 +15,7 @@ sap.ui.define(['sap/fe/test/ObjectPage', 'sap/ui/test/actions/Press'], function(
 
     return new ObjectPage(
         {
-            appId: 'ns.productshop',
+            appId: 'ns.products',
             componentId: 'ProductsObjectPage',
             contextPath: '/Products'
         },

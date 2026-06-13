@@ -22,9 +22,9 @@ sap.ui.require(
     "sap/ui/thirdparty/qunit-2",
     "sap/ui/qunit/qunit-junit",
     "sap/ui/qunit/qunit-coverage",
-    "ns/productshop/test/integration/FirstJourney",
-    "ns/productshop/test/integration/ProductsListJourney",
-    "ns/productshop/test/integration/ProductsObjectPageJourney",
+    "ns/products/test/integration/FirstJourney",
+    "ns/products/test/integration/ProductsListJourney",
+    "ns/products/test/integration/ProductsObjectPageJourney",
 ], function (QUnit) {
     "use strict";
     QUnit.start();

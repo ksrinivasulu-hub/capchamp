@@ -8,7 +8,7 @@ sap.ui.define(['sap/fe/test/ListReport'], function(ListReport) {
 
     return new ListReport(
         {
-            appId: 'ns.productshop',
+            appId: 'ns.products',
             componentId: 'ProductsList',
             contextPath: '/Products'
         },

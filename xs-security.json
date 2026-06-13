@@ -1,0 +1,19 @@
+{
+  "scopes": [
+    {
+      "name": "$XSAPPNAME.product-manager",
+      "description": "product-manager"
+    }
+  ],
+  "attributes": [],
+  "role-templates": [
+    {
+      "name": "product-manager",
+      "description": "generated",
+      "scope-references": [
+        "$XSAPPNAME.product-manager"
+      ],
+      "attribute-references": []
+    }
+  ]
+}

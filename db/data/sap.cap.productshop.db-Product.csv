@@ -1,6 +1,4 @@
-ID,name,describe,prod_price,prod_stock,emission,rating
-2448230,Cars,describe-2448230,300000.00,150,20000,A
-2448231,Bikes,describe-2448230,20000.00,300,30000,A+
-2448232,Tractors,describe-2448230,40000.00,100,40000,B+
-2448233,Cycles,describe-2448230,5000.00,160,60000,C+
-2448234,Motor-Cycles,Modern Cycles with the least features,250000.00,100,,A
+ID,name,describe,price,stock,criticality,supplier_ID,createdAt,createdBy,modifiedAt,modifiedBy,emission,rating
+f33a9437-b806-4b9b-9189-a8d4c34414ba,BMW,"Premium luxury vehicle with high performance",60000,130,4,13476236,2024-09-10,system_admin,2025-01-15,system_admin,180,4
+07a4930c-0e84-47dc-9e6b-e16b89a7d225,TATA,"Reliable and cost-effective vehicle for daily use",50000,700,1,13476237,2024-09-11,system_admin,2025-01-20,system_admin,150,2
+bebbdd4e-6049-4c5a-9647-92e46f4afa8b,Safari,"Spacious SUV with excellent comfort and durability",45000,250,3,13476238,2024-09-12,system_admin,2025-01-25,system_admin,170,3

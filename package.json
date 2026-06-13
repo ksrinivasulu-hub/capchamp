@@ -2,7 +2,9 @@
   "name": "productshop",
   "version": "1.0.0",
   "dependencies": {
-    "@sap/cds": "^9"
+    "@cap-js/hana": "^2.8.0",
+    "@sap/cds": "^9",
+    "@sap/xssec": "^4"
   },
   "devDependencies": {
     "@cap-js/sqlite": "^2.4",
@@ -10,13 +12,54 @@
   },
   "scripts": {
     "start": "cds-serve",
-    "watch-productshop": "cds watch --open ns.productshop/index.html?sap-ui-xx-viewCache=false --livereload false"
+    "watch-productshop": "cds watch --open ns.productshop/index.html?sap-ui-xx-viewCache=false --livereload false",
+    "watch-products": "cds watch --open ns.products/index.html?sap-ui-xx-viewCache=false --livereload false"
   },
   "private": true,
   "workspaces": [
     "app/*"
   ],
   "sapux": [
-    "app/productshop"
-  ]
+    "app/productshop",
+    "app/products"
+  ],
+  "cds": {
+    "requires": {
+      "db": {
+      "kind": "sqlite",
+      "credentials": {
+        "database": "db.sqlite"
+      }
+    },
+      "[development]": {
+        "auth": {
+          "kind": "mocked",
+          "users": {
+            "john": {
+              "roles": [
+                "product-manager"
+              ]
+            },
+            "Srinu": {
+              "password": "Srinu@123",
+              "roles": [
+                "product-manager"
+              ]
+            },
+            "mounika": {
+              "roles": [
+                "product-developer"
+              ]
+            },
+            "ssss": {
+              "password": "ssss@123",
+              "roles": [
+                "product-manager"
+              ]
+          }
+        }
+      }
+    }
+  }
+  }
 }

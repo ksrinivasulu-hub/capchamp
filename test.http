@@ -1,4 +1,28 @@
-GET http://localhost:4004/odata/v4/product/Products
+GET http://localhost:4004/odata/v4/product/Products?$expand=supplier&$select=name,rating,emission
 
 ####
-GET http://localhost:4004/odata/v4/product/Suppliers
+GET http://localhost:4004/odata/v4/product/Products
+
+
+####
+#POST http://localhost:4004/odata/v4/product/Products
+Content-Type: application/json
+
+ {
+      "emission": 70000,
+      "rating": "A",
+      "name": "AutoMotors",
+      "describe": "describe-2448230",
+      "prod_price": 550000,
+      "prod_stock": 60
+ }
+
+#####
+#  GET http://localhost:4004/rest/product/myFunction(name='Audi')
+ 
+POST http://localhost:4004/odata/v4/product/myAction
+Content-Type: application/json
+
+{
+     "name": "Tata Motors"
+}
